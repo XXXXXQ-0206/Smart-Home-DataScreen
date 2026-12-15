@@ -1,0 +1,12 @@
+{
+  "name": "@smart-home/eslint",
+  "version": "1.0.0",
+  "private": true,
+  "exports": "./index.mjs",
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint-plugin-vue": "^10.10.0",
+    "typescript": "~5.9.3"
+  }
+}

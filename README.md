@@ -59,9 +59,12 @@ Open the printed local URL after configuring a valid Smart-Home session. The API
 ## Build Instructions
 
 ```bash
+npm run typecheck
 npm run lint
 npm run build
 ```
+
+The application uses TypeScript 7. The private `tools/eslint` workspace keeps the Vue and TypeScript lint plugins on the compiler API they support. Run `npm ci` from the root to install both.
 
 Start the local development-board bridge with `npm run mqtt-proxy:start` after
 configuring `tools/mqtt-proxy/.env` from its example file.

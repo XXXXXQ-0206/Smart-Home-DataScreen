@@ -12,21 +12,21 @@
     "mqtt-proxy:test": "npm --prefix tools/mqtt-proxy test"
   },
   "dependencies": {
-    "axios": "^1.19.0",
+    "axios": "^1.20.0",
     "echarts": "^6.1.0",
-    "vue": "^3.2.13",
-    "vue-router": "^4.0.3"
+    "vue": "^3.5.47",
+    "vue-router": "^5.3.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
     "@typescript-eslint/parser": "^8.76.0",
-    "@vitejs/plugin-vue": "^6.0.8",
+    "@vitejs/plugin-vue": "^6.0.9",
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.10.0",
-    "globals": "^17.8.0",
+    "globals": "^17.12.0",
     "typescript": "^5.9.3",
-    "vite": "^7.3.6"
+    "vite": "^8.3.0"
   },
   "browserslist": [
     "> 1%",

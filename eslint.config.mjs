@@ -1,7 +1,5 @@
 import js from '@eslint/js'
-import tseslint from '@typescript-eslint/eslint-plugin'
-import tsParser from '@typescript-eslint/parser'
-import vue from 'eslint-plugin-vue'
+import { tseslint, tsParser, vue } from '@smart-home/eslint'
 import globals from 'globals'
 
 export default [

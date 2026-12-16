@@ -58,9 +58,12 @@ npm run dev
 ## 构建
 
 ```bash
+npm run typecheck
 npm run lint
 npm run build
 ```
+
+应用使用 TypeScript 7。Vue 与 TypeScript 的 ESLint 插件仍依赖旧版编译器接口，因此独立放在 `tools/eslint` 工作区。在根目录运行一次 `npm ci` 即可安装两套工具。
 
 配置 `tools/mqtt-proxy/.env` 后，可使用 `npm run mqtt-proxy:start` 启动开发板
 连接桥接器。

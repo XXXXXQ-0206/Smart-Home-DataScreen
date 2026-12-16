@@ -2,11 +2,13 @@
   "name": "smart-home-data-screen",
   "version": "1.0.0",
   "private": false,
+  "workspaces": ["tools/eslint"],
   "scripts": {
     "dev": "vite",
     "serve": "vite preview",
     "build": "vite build",
     "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
     "mqtt-proxy:install": "npm --prefix tools/mqtt-proxy ci",
     "mqtt-proxy:start": "npm --prefix tools/mqtt-proxy start",
     "mqtt-proxy:test": "npm --prefix tools/mqtt-proxy test"
@@ -19,13 +21,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.76.0",
     "@vitejs/plugin-vue": "^6.0.9",
     "eslint": "^10.17.0",
-    "eslint-plugin-vue": "^10.10.0",
     "globals": "^17.12.0",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vite": "^8.3.0"
   },
   "browserslist": [
